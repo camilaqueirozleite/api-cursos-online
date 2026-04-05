@@ -1,13 +1,14 @@
 📚 API de Cadastro de Cursos Online
 Desafio #4 — Mentoria M2.0 (Julio de Lima)
 
-https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white
-https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white
-https://img.shields.io/badge/Mocha-8D6748?style=for-the-badge&logo=mocha&logoColor=white
-https://img.shields.io/badge/Chai-A30701?style=for-the-badge&logo=chai&logoColor=white
-https://img.shields.io/badge/Supertest-000000?style=for-the-badge
-https://img.shields.io/badge/Mochawesome-5A5A5A?style=for-the-badge
-https://img.shields.io/badge/Status-Ativo-success?style=for-the-badge
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Mocha](https://img.shields.io/badge/Mocha-8D6748?style=for-the-badge&logo=mocha&logoColor=white)
+![Chai](https://img.shields.io/badge/Chai-A30701?style=for-the-badge&logo=chai&logoColor=white)
+![Supertest](https://img.shields.io/badge/Supertest-000000?style=for-the-badge)
+![Mochawesome](https://img.shields.io/badge/Mochawesome-5A5A5A?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Ativo-success?style=for-the-badge)
+
 
 📘 Visão Geral
 Este repositório apresenta a implementação do Desafio #4 — Construindo e Testando uma API de Cadastro, proposto na Mentoria M2.0.
