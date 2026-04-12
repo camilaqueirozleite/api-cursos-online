@@ -1,4 +1,5 @@
-📚 API de Cadastro de Cursos Online
+# API de Cursos Online
+
 Desafio #4 — Mentoria M2.0 (Julio de Lima)
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
@@ -6,92 +7,108 @@ Desafio #4 — Mentoria M2.0 (Julio de Lima)
 ![Mocha](https://img.shields.io/badge/Mocha-8D6748?style=for-the-badge&logo=mocha&logoColor=white)
 ![Chai](https://img.shields.io/badge/Chai-A30701?style=for-the-badge&logo=chai&logoColor=white)
 ![Supertest](https://img.shields.io/badge/Supertest-000000?style=for-the-badge)
-![Mochawesome](https://img.shields.io/badge/Mochawesome-5A5A5A?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Ativo-success?style=for-the-badge)
+![Swagger](https://img.shields.io/badge/Swagger-5AA1F2?style=for-the-badge&logo=swagger&logoColor=white)
 
+## Visão Geral
 
-📘 Visão Geral
-Este repositório apresenta a implementação do Desafio #4 — Construindo e Testando uma API de Cadastro, proposto na Mentoria M2.0.
-O objetivo é desenvolver uma API simples de cadastro utilizando JavaScript, Express e armazenamento em memória, acompanhada de testes automatizados criados com apoio de IA generativa.
+Este repositório contém uma API simples de cadastro de cursos online desenvolvida com JavaScript e Express.
+Os dados são armazenados em memória, e o projeto inclui documentação Swagger e testes automatizados com Mocha, Chai e Supertest.
 
-A solução foi construída com foco em qualidade, padronização, rastreabilidade e clareza, refletindo práticas adotadas em ambientes corporativos.
+## Tecnologias utilizadas
 
-🎯 Objetivo do Desafio
-Criar uma API de cadastro (tema livre).
-Definir regras de negócio claras e validadas.
-Implementar a API usando Express e salvar dados em memória.
-Criar testes automatizados cobrindo cenários positivos e negativos.
-Utilizar IA generativa como apoio no desenvolvimento.
-Versionar o projeto no GitHub e entregar o link conforme solicitado.
+- Node.js
+- Express
+- Swagger (swagger-jsdoc + swagger-ui-express)
+- Nodemon
+- Mocha
+- Chai
+- Supertest
 
-🛠️ Tecnologias Utilizadas
-Node.js
-Express
-dotenv
-Nodemon
-Mocha
-Chai
-Supertest
-Mochawesome
+## Requisitos
 
-📁 Estrutura do Projeto
-Código
-src/
- ├── app.js
- ├── database.js
-test/
- └── cursos.test.js
-server.js
-package.json
-package-lock.json
+- Node.js 18 ou superior
+- npm (que acompanha o Node.js)
 
-📌 Regras de Negócio
-nome: obrigatório
-instrutor: obrigatório
-cargaHoraria: deve ser maior que 0
-preco: deve ser maior que 0.01
-categoria: obrigatória
-ID gerado automaticamente
-Dados armazenados em memória
+Se você ainda não tem o Node instalado, baixe em:
 
-▶️ Como Executar o Projeto
-Instalar dependências
-bash
+https://nodejs.org/
+
+## Estrutura do projeto
+
+```
+api-cursos-online/
+├── src/
+│   ├── app.js
+│   └── database.js
+├── test/
+│   └── cursos.test.js
+├── server.js
+├── package.json
+└── package-lock.json
+```
+
+## Endpoints disponíveis
+
+- `GET /` - rota inicial de saúde da API
+- `POST /cursos` - cadastrar um novo curso
+- `GET /api-docs` - documentação Swagger da API
+
+## Regras de negócio
+
+- `nome`: obrigatório
+- `instrutor`: obrigatório
+- `cargaHoraria`: deve ser maior que 0
+- `preco`: deve ser maior que 0.01
+- `categoria`: obrigatório
+- `id`: gerado automaticamente
+- armazenado em memória durante a execução do servidor
+
+## Instalação e execução
+
+1. Clone o repositório:
+
+```bash
+git clone <URL-do-repositório>
+cd api-cursos-online
+```
+
+2. Instale as dependências:
+
+```bash
 npm install
-Iniciar o servidor
-bash
+```
+
+3. Inicie o servidor em modo de desenvolvimento:
+
+```bash
 npm run dev
-A API estará disponível em:
+```
 
-Código
-http://localhost:3000
-Executar os testes
-bash
+A API ficará disponível em:
+
+```text
+http://localhost:3500
+```
+
+## Documentação Swagger
+
+Após iniciar o servidor, acesse:
+
+```text
+http://localhost:3500/api-docs
+```
+
+A documentação exibe os detalhes do endpoint `POST /cursos` e permite testar a API diretamente pelo navegador.
+
+## Executar testes
+
+```bash
 npm test
-Acessar o relatório Mochawesome
-Código
-/mochawesome-report/mochawesome.html
+```
 
-🧪 Testes Automatizados
-A suíte de testes cobre:
-Cadastro bem-sucedido
-Validações de regras de negócio
-Retorno de erros para dados inválidos
-Estrutura da resposta da API
-O relatório Mochawesome consolida os resultados de forma clara e profissional.
+## Exemplo de requisição para cadastrar curso
 
-🌱 Variáveis de Ambiente
-Crie um arquivo .env na raiz:
-
-Código
-PORT=3000
-📬 Endpoint Disponível
-Criar um curso
-POST /cursos
-
-Exemplo de corpo da requisição:
-
-json
+```json
 {
   "nome": "API Testing",
   "instrutor": "Camila Leite",
@@ -99,11 +116,18 @@ json
   "preco": 99.9,
   "categoria": "Tecnologia"
 }
+```
 
-📈 Roadmap (Melhorias Futuras)
-Persistência em banco de dados
-Endpoints adicionais (GET, PUT, DELETE)
-Validações avançadas
-Pipeline de CI/CD
+## Observações
+
+- Este projeto não persiste dados em banco; os cursos são mantidos em memória enquanto o servidor estiver em execução.
+- A porta padrão usada pelo projeto é a `3500`.
+
+## Possíveis melhorias
+
+- persistência em banco de dados
+- endpoints adicionais (`GET`, `PUT`, `DELETE`)
+- validações mais robustas e tratamento de erros
+- integração com CI/CD
 
 
